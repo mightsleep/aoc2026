@@ -1,0 +1,12 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dev-dependencies]
+num-bigint = "0.5.1"
+
+[profile.release]
+codegen-units = 1
+debug = "line-tables-only"
